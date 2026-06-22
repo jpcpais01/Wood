@@ -139,7 +139,7 @@ export function Hero() {
           <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] bg-sand shadow-warm">
             <Image
               src={img.heroMain}
-              alt="Prato de ovos com abacate e pão tostado servido na Wood Coffee Brunch"
+              alt="Ovos Wood — ovo escalfado, chouriço e abacate sobre pão brioche"
               fill
               priority
               sizes="(max-width: 1024px) 90vw, 45vw"
@@ -158,7 +158,7 @@ export function Hero() {
             <div className="relative aspect-square">
               <Image
                 src={img.heroCoffee}
-                alt="Chávena de café com arte latte"
+                alt="Grande plano dos Ovos Wood com chouriço e sésamo"
                 fill
                 sizes="180px"
                 className="object-cover"

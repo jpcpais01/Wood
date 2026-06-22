@@ -1,24 +1,29 @@
 /**
- * Centralised image manifest. We use Unsplash (stable hot-linkable URLs,
- * whitelisted in next.config.mjs). Each container also carries a warm brand
- * background so the layout stays graceful if an image is slow or unavailable.
+ * Image manifest.
+ *
+ * Most photos are the restaurant's own, sourced from their TheFork listing and
+ * stored locally in /public/images (wood-1 … wood-9). TheFork had no specialty
+ * coffee / interior / terrace shots, so the "Café" category falls back to a
+ * tasteful Unsplash placeholder — swap it for a real coffee photo when available.
  */
-const u = (id: string, w = 1100) =>
+const local = (n: number) => `/images/wood-${n}.jpg`;
+
+const unsplash = (id: string, w = 900) =>
   `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=80`;
 
 export const img = {
-  heroMain: u("1525351484163-7529414344d8", 1300), // ovos & abacate
-  heroCoffee: u("1495474472287-4d71bcdd2085", 700), // latte art
-  heroPastry: u("1567620905732-2d1ec7ab7445", 700), // panquecas
+  heroMain: local(3), // Ovos Wood — prato de assinatura
+  heroCoffee: local(5), // Ovos Wood (grande plano)
+  heroPastry: local(4), // french toast (reserva)
 
-  conceptInterior: u("1559925393-8be0ec4767c8", 1000), // interior acolhedor
-  conceptTerrace: u("1554118811-1e0d58224f24", 800), // esplanada
-  conceptPour: u("1442512595331-e89e73853f31", 800), // método de coado
+  conceptInterior: local(9), // cheesecake de pistácio sobre mesa de madeira
+  conceptTerrace: local(8), // prato com sumo natural
+  conceptPour: local(2), // tosta de cogumelos (reserva)
 
-  menuBrunch: u("1533089860892-a7c6f0a88666", 900),
-  menuDoces: u("1567620905732-2d1ec7ab7445", 900),
-  menuCafe: u("1461023058943-07fcbe16d735", 900),
-  menuSalgados: u("1592890288564-76628a30a657", 900),
+  menuBrunch: local(1), // brunch completo em tábua de madeira
+  menuDoces: local(4), // french toast com chantilly e flores
+  menuCafe: unsplash("1461023058943-07fcbe16d735"), // café (placeholder)
+  menuSalgados: local(6), // bagel de salmão fumado
 
-  locationOutside: u("1521017432531-fbd92d768814", 1000), // fachada/café
+  locationOutside: local(8),
 } as const;

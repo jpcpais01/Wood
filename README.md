@@ -59,7 +59,7 @@ lib/
 
 - **Menu items** — edit [`lib/menu-data.ts`](lib/menu-data.ts).
 - **Contact details / hours / links** — edit [`lib/site.ts`](lib/site.ts) (TheFork & Instagram URLs live here).
-- **Images** — replace the Unsplash URLs in [`lib/images.ts`](lib/images.ts) with real photography. Place local files in `/public` and reference them as `/your-image.jpg` (no `next.config` change needed for local images).
+- **Images** — the restaurant's real photos (from their TheFork listing) live in [`public/images`](public/images) (`wood-1`…`wood-9`) and are wired up in [`lib/images.ts`](lib/images.ts). TheFork had no coffee/interior/terrace shots, so the **Café** category still uses an Unsplash placeholder — drop a real coffee photo into `/public/images` and point `menuCafe` at it. `wood-2` and `wood-7` are spare photos not currently placed.
 - **Colours / type scale** — [`tailwind.config.ts`](tailwind.config.ts) and the CSS variables in [`app/globals.css`](app/globals.css).
 - **Phone number** is a placeholder in `lib/site.ts` — update `phoneDisplay` / `phoneHref` with the real one.
 

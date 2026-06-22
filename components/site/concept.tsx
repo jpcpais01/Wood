@@ -33,7 +33,7 @@ export function Concept() {
               <div className="relative aspect-[5/6] overflow-hidden rounded-[2rem] bg-sand shadow-warm">
                 <Image
                   src={img.conceptInterior}
-                  alt="Interior acolhedor da Wood Coffee Brunch com elementos em madeira"
+                  alt="Cheesecake de pistácio servido sobre uma mesa de madeira"
                   fill
                   sizes="(max-width: 1024px) 90vw, 45vw"
                   className="object-cover"
@@ -44,7 +44,7 @@ export function Concept() {
                 <div className="relative aspect-[4/5]">
                   <Image
                     src={img.conceptTerrace}
-                    alt="Esplanada exterior com mesas ao sol"
+                    alt="Prato de almoço com arroz, salada e sumo natural"
                     fill
                     sizes="240px"
                     className="object-cover"
